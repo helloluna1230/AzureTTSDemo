@@ -1,0 +1,10 @@
+target/
+*.class
+*.log
+*.mp3
+*.wav
+.idea/
+*.iml
+.vscode/
+.DS_Store
+config.properties
